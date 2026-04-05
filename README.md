@@ -18,16 +18,39 @@ Replace this paragraph with your own summary of what your version does.
 ## How The System Works
 
 Explain your design in plain language.
+Each song uses 10 attributes, but my scoring system considers 4 key features.
 
 Some prompts to answer:
 
 - What features does each `Song` use in your system
-  - For example: genre, mood, energy, tempo
+Genre, mood, energy, acousticness.
 - What information does your `UserProfile` store
+The user is defined by 4 preferences:
+favorite_genre, favorite_mood, target_energy, likes_acoustic
 - How does your `Recommender` compute a score for each song
+It scores each of the 4 features individually.
+For genre and mood, it's binary: 1.0 if the song matches the user's preference, 0.0 if it doesn't. For energy and acousticness, it uses a Gaussian curve that rewards closeness. A song with energy exactly matching the user's target gets nearly 1.0, while a song that's very different gets close to 0.0. Then it combines these 4 scores into one number using a weighted average. Genre is weighted at 40% because it is most important, while mood, energy, and acousticness each get 20%. This produces a final score between 0 and 1 where 1 means perfect match for this user.
 - How do you choose which songs to recommend
+Once every song has a score, the system simply sorts them from highest to lowest score and returns the top songs for the user. The song at the top of the list is the best recommendation, and so on down the line.
 
 You can include a simple diagram or bullet list if helpful.
+
+flowchart 
+    A[CSV file: songs.csv]
+    B[load_songs()\nread rows and convert fields]
+    C[Song list\n(each song as a dict)]
+    D[user_prefs / taste_profile]
+    E[recommend_songs()\nfor each song:]
+    E1[calculate genre_score\ncalculate mood_score\ncalculate energy_score]
+    E2[combine scores\ninto weighted total_score]
+    F[collect (song, score, explanation)]
+    G[sort songs by score descending]
+    H[return top-k ranked recommendations]
+
+    A --> B --> C
+    D --> E
+    C --> E
+    E --> E1 --> E2 --> F --> G --> H
 
 ---
 

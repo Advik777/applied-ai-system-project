@@ -9,24 +9,35 @@ You will implement the functions in recommender.py:
 - recommend_songs
 """
 
-from recommender import load_songs, recommend_songs
+from .recommender import load_songs, recommend_songs
 
 
 def main() -> None:
     songs = load_songs("data/songs.csv") 
 
-    # Starter example profile
-    user_prefs = {"genre": "pop", "mood": "happy", "energy": 0.8}
+    # Define the taste profile
+    taste_profile = {
+        'favorite_genre': 'pop',
+        'favorite_mood': 'happy', 
+        'target_energy': 0.8,
+        'likes_acoustic': False
+    }
+
+    # For functional version
+    user_prefs = {
+        'genre': taste_profile['favorite_genre'],
+        'mood': taste_profile['favorite_mood'],
+        'energy': taste_profile['target_energy']
+    }
 
     recommendations = recommend_songs(user_prefs, songs, k=5)
 
     print("\nTop recommendations:\n")
     for rec in recommendations:
-        # You decide the structure of each returned item.
-        # A common pattern is: (song, score, explanation)
-        song, score, explanation = rec
+        song, score, reasons = rec
         print(f"{song['title']} - Score: {score:.2f}")
-        print(f"Because: {explanation}")
+        for reason in reasons:
+            print(f"  • {reason}")
         print()
 
 

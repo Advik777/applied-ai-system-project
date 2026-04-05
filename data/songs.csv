@@ -9,3 +9,10 @@ id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
 8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
 9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
 10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
+11,Golden Hour,Velvet Strings,classical,dreamy,0.25,65,0.72,0.35,0.95
+12,Firefly Night,Neon Pulse,electronic,energetic,0.88,128,0.77,0.84,0.15
+13,River Walk,Maple Lane,folk,nostalgic,0.48,98,0.68,0.50,0.80
+14,Street Cipher,MC Flux,rap,confident,0.85,102,0.63,0.76,0.10
+15,Thunder Forge,Iron Veil,metal,aggressive,0.94,150,0.30,0.60,0.08
+16,Sandstone Sunset,Tropical Drift,reggae,laid-back,0.55,85,0.74,0.68,0.65
+17,Glow Horizon,Luna Sol,soul,soulful,0.60,95,0.78,0.66,0.60

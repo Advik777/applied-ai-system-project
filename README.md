@@ -125,7 +125,7 @@ Examples:
 
 You will go deeper on this in your model card.
 
-The recommender has several limitations due to its small catalog of only 17 songs. Most genres have just one song, creating filter bubbles where users with rare genre preferences get poor recommendations. The Gaussian energy scoring heavily penalizes extreme preferences like very high or low energy, limiting options for those users. Mood is currently ignored in the experiment, which removes an important dimension of user taste. The system could be unfair in real use by favoring common genres and moderate energy levels while systematically under-serving niche preferences.
+The recommender has several limitations due to its small catalog. Most genres have just one song, creating filter bubbles where users with rare genre preferences get poor recommendations. The Gaussian energy scoring heavily penalizes extreme preferences like very high or low energy, limiting options for those users. Mood is currently ignored in the experiment, which removes an important dimension of user taste. The system could be unfair in real use by favoring common genres and moderate energy levels.
 
 ---
 

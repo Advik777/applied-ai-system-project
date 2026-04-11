@@ -9,11 +9,18 @@ You will implement the functions in recommender.py:
 - recommend_songs
 """
 
-from .recommender import load_songs, recommend_songs
+from pathlib import Path
+
+try:
+    from .recommender import load_songs, recommend_songs
+except ImportError:
+    from recommender import load_songs, recommend_songs
 
 
 def main() -> None:
-    songs = load_songs("data/songs.csv") 
+    repo_root = Path(__file__).resolve().parent.parent
+    songs_file = repo_root / "data" / "songs.csv"
+    songs = load_songs(str(songs_file))
 
     # Define the taste profile
     taste_profile = {

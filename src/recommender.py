@@ -46,14 +46,15 @@ class Recommender:
         
         for song in self.songs:
             genre_score = 1.0 if song.genre == user.favorite_genre else 0.0
-            mood_score = 1.0 if song.mood == user.favorite_mood else 0.0
+            # mood_score = 1.0 if song.mood == user.favorite_mood else 0.0  # Temporarily commented out
+            mood_score = 0.0  # Temporarily commented out
             energy_diff = song.energy - user.target_energy
-            energy_score = math.exp(-energy_diff**2 / (2 * sigma_sq))
+            energy_score = 2.0 * math.exp(-energy_diff**2 / (2 * sigma_sq))  # Doubled importance
             acoustic_target = 1.0 if user.likes_acoustic else 0.0
             acoustic_diff = song.acousticness - acoustic_target
             acoustic_score = math.exp(-acoustic_diff**2 / (2 * sigma_sq))
             
-            total_score = (2 * genre_score + mood_score + energy_score + acoustic_score) / 5
+            total_score = (1 * genre_score + mood_score + energy_score + acoustic_score) / 4  # Updated weights and normalization
             
             scored_songs.append((song, total_score))
         
@@ -73,54 +74,25 @@ class Recommender:
 
 def score_song(song: Dict, user_prefs: Dict) -> Tuple[float, List[str]]:
     """
-    Calculate a recommendation score for a single song with detailed reasoning.
-    
-    Evaluates the song against user preferences across 4 features:
-    1. Genre (categorical): 2.0 points if match, 0.0 otherwise
-    2. Mood (categorical): 1.0 points if match, 0.0 otherwise
-    3. Energy (numerical): 0-1.0 points via Gaussian similarity
-    4. Acousticness (numerical): 0-1.0 points via Gaussian similarity
-    
-    Final score = (total_points) / 5.0, normalized to [0, 1].
-    
-    The Gaussian formula for numerical features:
-        score = exp(-(value - target)^2 / (2 * sigma^2))
-        where sigma = 0.2 (bandwidth controlling preference zone)
-    
-    Args:
-        song (Dict): Song dictionary with keys:
-            'genre', 'mood', 'energy', 'acousticness'
-        user_prefs (Dict): User preference dictionary with keys:
-            'genre', 'mood', 'energy', 'likes_acoustic' (bool)
-    
-    Returns:
-        Tuple[float, List[str]]: 
-            - float: Numeric score on [0, 1] scale (1.0 = perfect match)
-            - List[str]: Itemized reasoning for each feature contribution
-    
-    Example:
-        >>> song = {'genre': 'pop', 'mood': 'happy', 'energy': 0.82, 'acousticness': 0.18}
-        >>> user = {'genre': 'pop', 'mood': 'happy', 'energy': 0.8, 'likes_acoustic': False}
-        >>> score, reasons = score_song(song, user)
-        >>> print(f"Score: {score:.2f}")
-        >>> for reason in reasons:
-        ...     print(f"  {reason}")
+    Score a single song against user preferences with detailed reasons.
+    Returns (numeric_score, list_of_reasons)
     """
     sigma = 0.2
     sigma_sq = sigma ** 2
     reasons = []
     
-    # Genre scoring: 2.0 points max
-    genre_points = 2.0 if song['genre'] == user_prefs['genre'] else 0.0
+    # Genre scoring: 1.0 points max (halved)
+    genre_points = 1.0 if song['genre'] == user_prefs['genre'] else 0.0
     reasons.append(f"Genre match: {song['genre']} vs. {user_prefs['genre']} (+{genre_points:.2f} points)")
     
-    # Mood scoring: 1.0 points max
-    mood_points = 1.0 if song['mood'] == user_prefs['mood'] else 0.0
+    # Mood scoring: 0.0 points max (temporarily commented out)
+    # mood_points = 1.0 if song['mood'] == user_prefs['mood'] else 0.0
+    mood_points = 0.0  # Temporarily commented out
     reasons.append(f"Mood match: {song['mood']} vs. {user_prefs['mood']} (+{mood_points:.2f} points)")
     
-    # Energy scoring: 1.0 points max (Gaussian)
+    # Energy scoring: 2.0 points max (Gaussian, doubled importance)
     energy_diff = song['energy'] - user_prefs['energy']
-    energy_points = math.exp(-energy_diff**2 / (2 * sigma_sq))
+    energy_points = 2.0 * math.exp(-energy_diff**2 / (2 * sigma_sq))
     reasons.append(f"Energy closeness: {song['energy']:.2f} vs. target {user_prefs['energy']:.2f} (+{energy_points:.2f} points)")
     
     # Acousticness scoring: 1.0 points max (Gaussian)
@@ -130,10 +102,10 @@ def score_song(song: Dict, user_prefs: Dict) -> Tuple[float, List[str]]:
     acoustic_points = math.exp(-acoustic_diff**2 / (2 * sigma_sq))
     reasons.append(f"Acousticness: {song['acousticness']:.2f} vs. target {acoustic_target:.2f} ({acoustic_pref}) (+{acoustic_points:.2f} points)")
     
-    # Total score: normalize by max possible (2+1+1+1=5)
+    # Total score: normalize by max possible (1+0+2+1=4)
     total_points = genre_points + mood_points + energy_points + acoustic_points
-    numeric_score = total_points / 5.0
-    reasons.append(f"Final Score: {total_points:.2f} / 5.0 = {numeric_score:.2f}")
+    numeric_score = total_points / 4.0
+    reasons.append(f"Final Score: {total_points:.2f} / 4.0 = {numeric_score:.2f}")
     
     return numeric_score, reasons
 

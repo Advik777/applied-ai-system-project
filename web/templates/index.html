@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibeSync — AI Music Recommender</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🎵</span>
+        <span class="logo-text">VibeSync</span>
+      </div>
+      <div class="header-meta">AI-powered music recommendations</div>
+    </div>
+  </header>
+
+  <!-- Main layout -->
+  <main class="layout">
+
+    <!-- ── Left panel: inputs ── -->
+    <aside class="panel panel-input">
+      <h2 class="panel-title">Your Vibe</h2>
+
+      <form id="vibeForm" autocomplete="off">
+
+        <!-- Vibe text -->
+        <div class="field">
+          <label for="vibeText">Describe the mood you're in</label>
+          <textarea
+            id="vibeText"
+            name="vibe_text"
+            rows="4"
+            placeholder="e.g. late-night drive with rain on the windows, something moody and electronic…"
+          ></textarea>
+          <p class="field-hint">AI will interpret your vibe and refine the search.</p>
+        </div>
+
+        <div class="divider"><span>Optional filters</span></div>
+
+        <!-- Genre -->
+        <div class="field">
+          <label for="genre">Genre</label>
+          <select id="genre" name="genre">
+            <option value="any">Any genre</option>
+            <option value="pop">Pop</option>
+            <option value="lofi">Lofi</option>
+            <option value="rock">Rock</option>
+            <option value="ambient">Ambient</option>
+            <option value="jazz">Jazz</option>
+            <option value="synthwave">Synthwave</option>
+            <option value="indie pop">Indie Pop</option>
+            <option value="classical">Classical</option>
+            <option value="electronic">Electronic</option>
+            <option value="folk">Folk</option>
+            <option value="rap">Rap</option>
+            <option value="metal">Metal</option>
+            <option value="reggae">Reggae</option>
+            <option value="soul">Soul</option>
+          </select>
+        </div>
+
+        <!-- Mood -->
+        <div class="field">
+          <label for="mood">Mood</label>
+          <select id="mood" name="mood">
+            <option value="any">Any mood</option>
+            <option value="happy">Happy</option>
+            <option value="chill">Chill</option>
+            <option value="intense">Intense</option>
+            <option value="relaxed">Relaxed</option>
+            <option value="focused">Focused</option>
+            <option value="moody">Moody</option>
+            <option value="dreamy">Dreamy</option>
+            <option value="energetic">Energetic</option>
+            <option value="nostalgic">Nostalgic</option>
+            <option value="confident">Confident</option>
+            <option value="aggressive">Aggressive</option>
+            <option value="laid-back">Laid-back</option>
+            <option value="soulful">Soulful</option>
+          </select>
+        </div>
+
+        <!-- Energy slider -->
+        <div class="field">
+          <label for="energy">
+            Energy level
+            <span class="slider-value" id="energyVal">0.5</span>
+          </label>
+          <div class="slider-row">
+            <span class="slider-label">Low</span>
+            <input
+              type="range"
+              id="energy"
+              name="energy"
+              min="0" max="1" step="0.05"
+              value="0.5"
+            />
+            <span class="slider-label">High</span>
+          </div>
+        </div>
+
+        <!-- Acoustic toggle -->
+        <div class="field field-row">
+          <label for="acoustic">Prefer acoustic / organic sound</label>
+          <label class="toggle">
+            <input type="checkbox" id="acoustic" name="acoustic" />
+            <span class="toggle-track"></span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary" id="submitBtn">
+          <span class="btn-icon">✨</span>
+          Get Recommendations
+        </button>
+      </form>
+    </aside>
+
+    <!-- ── Right panel: results ── -->
+    <section class="panel panel-results" id="resultsPanel">
+      <!-- Empty state -->
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">🎧</div>
+        <p>Describe your vibe and hit <strong>Get Recommendations</strong></p>
+      </div>
+
+      <!-- Loading state -->
+      <div class="loading-state hidden" id="loadingState">
+        <div class="spinner"></div>
+        <p class="loading-text">Tuning into your vibe…</p>
+      </div>
+
+      <!-- Results list -->
+      <ol class="results-list hidden" id="resultsList"></ol>
+    </section>
+  </main>
+
+  <!-- ── Debug panel ── -->
+  <section class="debug-panel" id="debugPanel">
+    <button class="debug-toggle" id="debugToggle" aria-expanded="false">
+      <span>🔬 Debug Panel</span>
+      <span class="debug-arrow">▲</span>
+    </button>
+
+    <div class="debug-body hidden" id="debugBody">
+      <!-- Weights -->
+      <div class="debug-section">
+        <h3>Current Feature Weights
+          <button class="btn-reset" id="resetWeightsBtn" title="Reset weights to defaults">↺ Reset</button>
+        </h3>
+        <div class="weights-grid" id="weightsGrid">
+          <!-- populated by JS -->
+        </div>
+      </div>
+
+      <!-- Retrieved songs -->
+      <div class="debug-section">
+        <h3>Retrieved Songs <span class="debug-tag" id="retrievedTag"></span></h3>
+        <div id="retrievedList" class="debug-list"></div>
+      </div>
+
+      <!-- LLM extraction -->
+      <div class="debug-section">
+        <h3>LLM Query Analysis</h3>
+        <pre class="debug-code" id="llmExtraction">Run a recommendation to see output.</pre>
+      </div>
+
+      <!-- Logs -->
+      <div class="debug-section">
+        <h3>Recent Interaction Log
+          <button class="btn-reset" id="refreshLogsBtn">↻ Refresh</button>
+        </h3>
+        <div id="logsList" class="debug-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

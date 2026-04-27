@@ -1,18 +1,18 @@
-id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
-1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18
-2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71
-3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10
-4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86
-5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05
-6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92
-7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89
-8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
-9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
-10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
-11,Golden Hour,Velvet Strings,classical,dreamy,0.25,65,0.72,0.35,0.95
-12,Firefly Night,Neon Pulse,electronic,energetic,0.88,128,0.77,0.84,0.15
-13,River Walk,Maple Lane,folk,nostalgic,0.48,98,0.68,0.50,0.80
-14,Street Cipher,MC Flux,rap,confident,0.85,102,0.63,0.76,0.10
-15,Thunder Forge,Iron Veil,metal,aggressive,0.94,150,0.30,0.60,0.08
-16,Sandstone Sunset,Tropical Drift,reggae,laid-back,0.55,85,0.74,0.68,0.65
-17,Glow Horizon,Luna Sol,soul,soulful,0.60,95,0.78,0.66,0.60
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness,context_tags,description
+1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18,"upbeat,morning,city,dance,radio,bright,energetic,pop,summer,fun",A bright catchy pop track capturing a city sunrise full of energy and happiness
+2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71,"study,focus,night,coding,lofi,chill,ambient,relaxing,background,calm",Soft lofi beats ideal for late-night coding or studying with gentle acoustic textures
+3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10,"intense,powerful,driving,fast,electric,adrenaline,workout,running,rock,aggressive",Electrifying rock with thunderous energy built for pushing limits at full speed
+4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86,"quiet,rain,study,library,lofi,acoustic,soft,calm,reading,cozy",Perfect acoustic lofi for quiet study sessions evoking the peaceful ambiance of rain
+5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05,"workout,gym,intense,powerful,motivating,dance,electronic,fast,pumped,fitness",Maximum energy pop with relentless drive engineered for intense gym workouts
+6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92,"ambient,space,dreamy,peaceful,meditation,acoustic,ethereal,calm,introspective,relaxing",Gentle ambient soundscapes inviting deep introspection and serene calm
+7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89,"jazz,cafe,coffee,acoustic,relaxed,morning,mellow,vintage,storytelling,warm",Warm acoustic jazz with the cozy intimacy of a neighborhood cafe
+8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22,"synthwave,night,driving,retro,80s,moody,electronic,neon,cinematic,urban",Pulsing synthwave capturing the electric mood of a late-night city drive with neon lights
+9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78,"focus,study,lofi,concentration,productive,calm,academic,work,flow,acoustic",Optimized lofi acoustics for deep focus and productive flow states
+10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35,"indie,pop,happy,rooftop,celebration,summer,upbeat,warm,social,evening",Feel-good indie pop capturing the joy of rooftop gatherings under warm summer lights
+11,Golden Hour,Velvet Strings,classical,dreamy,0.25,65,0.72,0.35,0.95,"classical,acoustic,peaceful,dreamy,golden,sunset,romantic,strings,soft,meditative",Delicate classical strings evoking the golden haze of sunset deeply acoustic and meditative
+12,Firefly Night,Neon Pulse,electronic,energetic,0.88,128,0.77,0.84,0.15,"electronic,dance,energetic,night,festival,rave,intense,bass,club,vibrant",High-energy electronic dance music with vibrant bass drops for dance floors and festivals
+13,River Walk,Maple Lane,folk,nostalgic,0.48,98,0.68,0.50,0.80,"folk,acoustic,nostalgic,nature,walk,outdoor,storytelling,earthy,gentle,warm",Earthy acoustic folk evoking nostalgia of riverside walks with heartfelt storytelling
+14,Street Cipher,MC Flux,rap,confident,0.85,102,0.63,0.76,0.10,"rap,confident,street,urban,powerful,lyrical,hip-hop,beat,bold,energetic",Bold confident rap with sharp lyrics and a powerful beat from the city streets
+15,Thunder Forge,Iron Veil,metal,aggressive,0.94,150,0.30,0.60,0.08,"metal,aggressive,intense,heavy,loud,electric,powerful,fast,extreme,dark",Relentlessly aggressive metal with thunderous riffs and lightning speed for maximum intensity
+16,Sandstone Sunset,Tropical Drift,reggae,laid-back,0.55,85,0.74,0.68,0.65,"reggae,relaxed,laid-back,tropical,beach,sunset,chill,warm,acoustic,groove",Breezy reggae grooves with warm acoustic tones evoking lazy sunset sessions on the beach
+17,Glow Horizon,Luna Sol,soul,soulful,0.60,95,0.78,0.66,0.60,"soul,soulful,warm,emotional,smooth,groove,acoustic,heartfelt,vocal,mellow",Smooth soul with heartfelt vocals and warm grooves glowing with emotional depth

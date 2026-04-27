@@ -1,0 +1,3186 @@
+[
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T13:59:50.383189",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:03.061487",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:04.237659",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:05.065790",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:05.728515",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:06.330242",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:07.272471",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:08.112665",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:09.473186",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:00:10.337724",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "any",
+      "energy": 0.3,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.8504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.737,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.5,
+          "energy": 0.8353,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.116,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0796,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.103,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.5,
+          "energy": 0.0149,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:03:08.669692",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "any",
+      "mood": "any",
+      "energy": 0.5,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 4,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Firefly Night",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.5137,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 0.5,
+          "energy": 0.0991,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.5008,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 0.5,
+          "energy": 0.4578,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.485,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 0.5,
+          "energy": 0.9231,
+          "acousticness": 0.0018
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.4839,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 0.5,
+          "energy": 0.1645,
+          "acousticness": 0.7548
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:15:48.881939",
+    "query": "morning sunshine",
+    "user_profile": {
+      "vibe_text": "morning sunshine",
+      "genre": "lofi",
+      "mood": "relaxed",
+      "energy": 0.4,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Coffee Shop Stories",
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Sunrise City",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7092,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.6689,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.5697,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9888,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Sandstone Sunset",
+        "artist": "Tropical Drift",
+        "score": 0.1942,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.7548,
+          "acousticness": 0.2163
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:16:11.888537",
+    "query": "morning sunshine",
+    "user_profile": {
+      "vibe_text": "morning sunshine",
+      "genre": "jazz",
+      "mood": "happy",
+      "energy": 0.65,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 3,
+    "retrieved_titles": [
+      "Coffee Shop Stories",
+      "Sunrise City",
+      "Rooftop Lights"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.647,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.3753,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Rooftop Lights",
+        "artist": "Indigo Parade",
+        "score": 0.3729,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.8596,
+          "acousticness": 0.0051
+        }
+      },
+      {
+        "title": "Sunrise City",
+        "artist": "Neon Echo",
+        "score": 0.3394,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.6968,
+          "acousticness": 0.0002
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T14:23:30.429082",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "relaxed",
+      "energy": 0.4,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 8,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Coffee Shop Stories",
+      "Firefly Night",
+      "Gym Hero",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.6001,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.5994,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.0018
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.5939,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9692,
+          "acousticness": 0.0001
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.3978,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9888,
+          "acousticness": 0.0001
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.1998,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0299,
+          "acousticness": 0.9692
+        }
+      }
+    ]
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:24:03.312359",
+    "song": "Midnight Coding",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "weights_after": {
+      "genre": 0.4108,
+      "mood": 0.1786,
+      "energy": 0.2319,
+      "acousticness": 0.1786
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:24:07.086780",
+    "song": "Midnight Coding",
+    "action": "dislike",
+    "weights_before": {
+      "genre": 0.4108,
+      "mood": 0.1786,
+      "energy": 0.2319,
+      "acousticness": 0.1786
+    },
+    "weights_after": {
+      "genre": 0.3985,
+      "mood": 0.2029,
+      "energy": 0.1957,
+      "acousticness": 0.2029
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:24:08.628064",
+    "song": "Midnight Coding",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.3985,
+      "mood": 0.2029,
+      "energy": 0.1957,
+      "acousticness": 0.2029
+    },
+    "weights_after": {
+      "genre": 0.4095,
+      "mood": 0.1812,
+      "energy": 0.2281,
+      "acousticness": 0.1812
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:24:13.633616",
+    "song": "Focus Flow",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4095,
+      "mood": 0.1812,
+      "energy": 0.2281,
+      "acousticness": 0.1812
+    },
+    "weights_after": {
+      "genre": 0.4192,
+      "mood": 0.1618,
+      "energy": 0.2572,
+      "acousticness": 0.1618
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:24:15.192241",
+    "song": "Focus Flow",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4192,
+      "mood": 0.1618,
+      "energy": 0.2572,
+      "acousticness": 0.1618
+    },
+    "weights_after": {
+      "genre": 0.4279,
+      "mood": 0.1445,
+      "energy": 0.2832,
+      "acousticness": 0.1445
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:24:53.683502",
+    "song": "Focus Flow",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4279,
+      "mood": 0.1445,
+      "energy": 0.2832,
+      "acousticness": 0.1445
+    },
+    "weights_after": {
+      "genre": 0.4356,
+      "mood": 0.129,
+      "energy": 0.3064,
+      "acousticness": 0.129
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:25:06.036270",
+    "song": "Midnight Coding",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4356,
+      "mood": 0.129,
+      "energy": 0.3064,
+      "acousticness": 0.129
+    },
+    "weights_after": {
+      "genre": 0.4426,
+      "mood": 0.1152,
+      "energy": 0.327,
+      "acousticness": 0.1152
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:25:08.162964",
+    "song": "Midnight Coding",
+    "action": "dislike",
+    "weights_before": {
+      "genre": 0.4426,
+      "mood": 0.1152,
+      "energy": 0.327,
+      "acousticness": 0.1152
+    },
+    "weights_after": {
+      "genre": 0.4346,
+      "mood": 0.1309,
+      "energy": 0.3036,
+      "acousticness": 0.1309
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T14:28:20.024358",
+    "song": "Library Rain",
+    "action": "dislike",
+    "weights_before": {
+      "genre": 0.4346,
+      "mood": 0.1309,
+      "energy": 0.3036,
+      "acousticness": 0.1309
+    },
+    "weights_after": {
+      "genre": 0.4248,
+      "mood": 0.1484,
+      "energy": 0.2784,
+      "acousticness": 0.1484
+    }
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T18:17:17.245642",
+    "query": "morning sunshine",
+    "user_profile": {
+      "vibe_text": "morning sunshine",
+      "genre": "lofi",
+      "mood": "relaxed",
+      "energy": 0.2,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Coffee Shop Stories",
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Sunrise City",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7075,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.7548,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.6305,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.6065,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.5791,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.5461,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.5113,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.6968,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Sandstone Sunset",
+        "artist": "Tropical Drift",
+        "score": 0.0865,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.2163,
+          "acousticness": 0.2163
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T18:18:02.764597",
+    "query": "happy morning",
+    "user_profile": {
+      "vibe_text": "happy morning",
+      "genre": "lofi",
+      "mood": "happy",
+      "energy": 0.4,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Rooftop Lights",
+      "Sunrise City",
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Coffee Shop Stories"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7092,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.6689,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.3697,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9888,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Rooftop Lights",
+        "artist": "Indigo Parade",
+        "score": 0.2406,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.1979,
+          "acousticness": 0.0051
+        }
+      }
+    ]
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T18:18:20.528687",
+    "song": "Rooftop Lights",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "weights_after": {
+      "genre": 0.3774,
+      "mood": 0.2453,
+      "energy": 0.1887,
+      "acousticness": 0.1887
+    }
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T18:18:49.552940",
+    "query": "happy morning",
+    "user_profile": {
+      "vibe_text": "happy morning",
+      "genre": "lofi",
+      "mood": "happy",
+      "energy": 0.4,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Rooftop Lights",
+      "Sunrise City",
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Coffee Shop Stories"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7504,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9692,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.7092,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.6689,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.3697,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9888,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Rooftop Lights",
+        "artist": "Indigo Parade",
+        "score": 0.2406,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.1979,
+          "acousticness": 0.0051
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T18:19:19.357669",
+    "query": "morning",
+    "user_profile": {
+      "vibe_text": "morning",
+      "genre": "any",
+      "mood": "relaxed",
+      "energy": 0.4,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 3,
+    "retrieved_titles": [
+      "Coffee Shop Stories",
+      "Sunrise City",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.5978,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 1.0,
+          "energy": 0.9888,
+          "acousticness": 0.0001
+        }
+      },
+      {
+        "title": "Sunrise City",
+        "artist": "Neon Echo",
+        "score": 0.3554,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 0.0,
+          "energy": 0.1103,
+          "acousticness": 0.667
+        }
+      },
+      {
+        "title": "Sandstone Sunset",
+        "artist": "Tropical Drift",
+        "score": 0.352,
+        "feature_scores": {
+          "genre": 0.5,
+          "mood": 0.0,
+          "energy": 0.7548,
+          "acousticness": 0.0051
+        }
+      }
+    ]
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T18:19:28.061771",
+    "song": "Sunrise City",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "weights_after": {
+      "genre": 0.3846,
+      "mood": 0.1923,
+      "energy": 0.1923,
+      "acousticness": 0.2308
+    }
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T19:40:35.256849",
+    "query": "focused study session",
+    "user_profile": {
+      "vibe_text": "focused study session",
+      "genre": "lofi",
+      "mood": "focused",
+      "energy": 0.5,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 4,
+    "retrieved_titles": [
+      "Focus Flow",
+      "Library Rain",
+      "Midnight Coding",
+      "Firefly Night"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.8857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7075,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.7548,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.6545,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9231,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.0329,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.1645,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:36:29.940124",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "relaxed",
+      "energy": 0.2,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 8,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Focus Flow",
+      "Library Rain",
+      "Coffee Shop Stories",
+      "Firefly Night",
+      "Gym Hero",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7075,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.7548,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.6305,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.6065,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.5791,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.5461,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.5113,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.6968,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Sandstone Sunset",
+        "artist": "Tropical Drift",
+        "score": 0.0865,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.2163,
+          "acousticness": 0.2163
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:36:57.816848",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "lofi",
+      "mood": "chill",
+      "energy": 0.2,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 8,
+    "retrieved_titles": [
+      "Midnight Coding",
+      "Night Drive Loop",
+      "Library Rain",
+      "Focus Flow",
+      "Firefly Night",
+      "Gym Hero",
+      "Spacewalk Thoughts",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.9075,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.7548,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.7791,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.5461,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.6305,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.6065,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Spacewalk Thoughts",
+        "artist": "Orbit Bloom",
+        "score": 0.5692,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9231,
+          "acousticness": 0.9231
+        }
+      },
+      {
+        "title": "Sandstone Sunset",
+        "artist": "Tropical Drift",
+        "score": 0.0865,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.2163,
+          "acousticness": 0.2163
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:37:19.779010",
+    "query": "late night drive",
+    "user_profile": {
+      "vibe_text": "late night drive",
+      "genre": "metal",
+      "mood": "aggressive",
+      "energy": 0.2,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Thunder Forge",
+      "Night Drive Loop",
+      "Midnight Coding",
+      "Firefly Night",
+      "Storm Runner",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.6002,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.0011,
+          "acousticness": 0.0
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.1791,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5461,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.0047,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0228,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.0006,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0031,
+          "acousticness": 0.0001
+        }
+      },
+      {
+        "title": "Storm Runner",
+        "artist": "Voltline",
+        "score": 0.0004,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0018,
+          "acousticness": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:38:30.766579",
+    "query": "late night drive, rain on the windows, something dark and electronic",
+    "user_profile": {
+      "vibe_text": "late night drive, rain on the windows, something dark and electronic",
+      "genre": "electronic",
+      "mood": "moody",
+      "energy": 0.4,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 5,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Midnight Coding",
+      "Gym Hero",
+      "Thunder Forge"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.5622,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.0561,
+          "acousticness": 0.7548
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.3525,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.2163,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.1998,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0299,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.1994,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.0018
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.1898,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0261,
+          "acousticness": 0.9231
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:39:41.394076",
+    "query": "need to get work done, something calm without lyrics",
+    "user_profile": {
+      "vibe_text": "need to get work done, something calm without lyrics",
+      "genre": "lofi",
+      "mood": "relaxed",
+      "energy": 0.2,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 8,
+    "retrieved_titles": [
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Coffee Shop Stories",
+      "Spacewalk Thoughts",
+      "Firefly Night",
+      "Street Cipher",
+      "Sandstone Sunset"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.551,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.7548,
+          "acousticness": 0.0001
+        }
+      },
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.5214,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.6065,
+          "acousticness": 0.0005
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.5096,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.5461,
+          "acousticness": 0.0018
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.3394,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.6968,
+          "acousticness": 0.0001
+        }
+      },
+      {
+        "title": "Spacewalk Thoughts",
+        "artist": "Orbit Bloom",
+        "score": 0.1846,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9231,
+          "acousticness": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:45:12.430014",
+    "query": "need to get work done, something calm without lyrics",
+    "user_profile": {
+      "vibe_text": "need to get work done, something calm without lyrics",
+      "genre": "lofi",
+      "mood": "focused",
+      "energy": 0.35,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Spacewalk Thoughts",
+      "Firefly Night",
+      "Street Cipher"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.9031,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7565,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.658,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Spacewalk Thoughts",
+        "artist": "Orbit Bloom",
+        "score": 0.3727,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.9231
+        }
+      },
+      {
+        "title": "Street Cipher",
+        "artist": "MC Flux",
+        "score": 0.0088,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0439,
+          "acousticness": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:47:37.165497",
+    "query": "need to get work done, something calm without lyrics",
+    "user_profile": {
+      "vibe_text": "need to get work done, something calm without lyrics",
+      "genre": "lofi",
+      "mood": "focused",
+      "energy": 0.35,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Focus Flow",
+      "Midnight Coding",
+      "Library Rain",
+      "Spacewalk Thoughts",
+      "Firefly Night",
+      "Street Cipher"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.9031,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7565,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.658,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Spacewalk Thoughts",
+        "artist": "Orbit Bloom",
+        "score": 0.3727,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.9231
+        }
+      },
+      {
+        "title": "Street Cipher",
+        "artist": "MC Flux",
+        "score": 0.0088,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0439,
+          "acousticness": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T22:47:52.595150",
+    "query": "calm instrumental focus study ambient",
+    "user_profile": {
+      "vibe_text": "calm instrumental focus study ambient",
+      "genre": "lofi",
+      "mood": "focused",
+      "energy": 0.35,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 4,
+    "retrieved_titles": [
+      "Focus Flow",
+      "Midnight Coding",
+      "Spacewalk Thoughts",
+      "Library Rain"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.9031,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.7565,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.658,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Spacewalk Thoughts",
+        "artist": "Orbit Bloom",
+        "score": 0.3727,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.9231
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:04:45.827533",
+    "query": "dark electronic night driving moody",
+    "user_profile": {
+      "vibe_text": "dark electronic night driving moody",
+      "genre": "electronic",
+      "mood": "moody",
+      "energy": 0.7,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Gym Hero",
+      "Midnight Coding",
+      "Thunder Forge",
+      "Storm Runner"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.6844,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.667,
+          "acousticness": 0.7548
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.5031,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.2971,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5162,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Storm Runner",
+        "artist": "Voltline",
+        "score": 0.2917,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5762,
+          "acousticness": 0.8825
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.282,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.4868,
+          "acousticness": 0.9231
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:05:15.799946",
+    "query": "dark electronic night driving moody",
+    "user_profile": {
+      "vibe_text": "dark electronic night driving moody",
+      "genre": "synthwave",
+      "mood": "moody",
+      "energy": 0.65,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Midnight Coding",
+      "Thunder Forge",
+      "Storm Runner",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.8857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.2689,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.3753,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Storm Runner",
+        "artist": "Voltline",
+        "score": 0.2624,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.4296,
+          "acousticness": 0.8825
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.2545,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.3495,
+          "acousticness": 0.9231
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.2542,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5162,
+          "acousticness": 0.7548
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:06:25.841450",
+    "query": "dark electronic night driving moody",
+    "user_profile": {
+      "vibe_text": "dark electronic night driving moody",
+      "genre": "electronic",
+      "mood": "moody",
+      "energy": 0.7,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Gym Hero",
+      "Midnight Coding",
+      "Thunder Forge",
+      "Storm Runner"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.6844,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.667,
+          "acousticness": 0.7548
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.5031,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.2971,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5162,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Storm Runner",
+        "artist": "Voltline",
+        "score": 0.2917,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5762,
+          "acousticness": 0.8825
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.282,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.4868,
+          "acousticness": 0.9231
+        }
+      }
+    ]
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:06:40.172717",
+    "song": "Firefly Night",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "weights_after": {
+      "genre": 0.4016,
+      "mood": 0.1746,
+      "energy": 0.2096,
+      "acousticness": 0.2142
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:06:44.272544",
+    "song": "Night Drive Loop",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4016,
+      "mood": 0.1746,
+      "energy": 0.2096,
+      "acousticness": 0.2142
+    },
+    "weights_after": {
+      "genre": 0.3592,
+      "mood": 0.2098,
+      "energy": 0.2394,
+      "acousticness": 0.1915
+    }
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:07:02.835220",
+    "query": "dark electronic night",
+    "user_profile": {
+      "vibe_text": "dark electronic night",
+      "genre": "electronic",
+      "mood": "moody",
+      "energy": 0.7,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 5,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Gym Hero",
+      "Midnight Coding",
+      "Thunder Forge"
+    ],
+    "weights_used": {
+      "genre": 0.3592,
+      "mood": 0.2098,
+      "energy": 0.2394,
+      "acousticness": 0.1915
+    },
+    "recommendations": [
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.6635,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.667,
+          "acousticness": 0.7548
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.5465,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.3092,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5162,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.2934,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.4868,
+          "acousticness": 0.9231
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.0902,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.3753,
+          "acousticness": 0.0018
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:16:46.265017",
+    "query": "late night drive, rain on the windows, something dark and electronic",
+    "user_profile": {
+      "vibe_text": "late night drive, rain on the windows, something dark and electronic",
+      "genre": "electronic",
+      "mood": "moody",
+      "energy": 0.4,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Library Rain",
+      "Firefly Night",
+      "Midnight Coding",
+      "Gym Hero",
+      "Thunder Forge"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.5622,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.0561,
+          "acousticness": 0.7548
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.3525,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.2163,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.1998,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.0299,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.1994,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.0018
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.1939,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9692,
+          "acousticness": 0.0001
+        }
+      }
+    ]
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:20:43.353619",
+    "query": "dark electronic night driving moody",
+    "user_profile": {
+      "vibe_text": "dark electronic night driving moody",
+      "genre": "synthwave",
+      "mood": "moody",
+      "energy": 0.65,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Midnight Coding",
+      "Thunder Forge",
+      "Storm Runner",
+      "Gym Hero"
+    ],
+    "weights_used": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "recommendations": [
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.8857,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.8825,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.2689,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.3753,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Storm Runner",
+        "artist": "Voltline",
+        "score": 0.2624,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.4296,
+          "acousticness": 0.8825
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.2545,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.3495,
+          "acousticness": 0.9231
+        }
+      },
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.2542,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5162,
+          "acousticness": 0.7548
+        }
+      }
+    ]
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:21:29.071272",
+    "song": "Night Drive Loop",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4,
+      "mood": 0.2,
+      "energy": 0.2,
+      "acousticness": 0.2
+    },
+    "weights_after": {
+      "genre": 0.3922,
+      "mood": 0.2217,
+      "energy": 0.2157,
+      "acousticness": 0.1705
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:21:37.180168",
+    "song": "Night Drive Loop",
+    "action": "dislike",
+    "weights_before": {
+      "genre": 0.3922,
+      "mood": 0.2217,
+      "energy": 0.2157,
+      "acousticness": 0.1705
+    },
+    "weights_after": {
+      "genre": 0.4016,
+      "mood": 0.1955,
+      "energy": 0.1967,
+      "acousticness": 0.2062
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:21:43.711757",
+    "song": "Night Drive Loop",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.4016,
+      "mood": 0.1955,
+      "energy": 0.1967,
+      "acousticness": 0.2062
+    },
+    "weights_after": {
+      "genre": 0.3936,
+      "mood": 0.2178,
+      "energy": 0.2129,
+      "acousticness": 0.1758
+    }
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:22:43.254801",
+    "query": "calm focus work study lofi acoustic",
+    "user_profile": {
+      "vibe_text": "calm focus work study lofi acoustic",
+      "genre": "lofi",
+      "mood": "focused",
+      "energy": 0.35,
+      "likes_acoustic": true
+    },
+    "retrieved_count": 9,
+    "retrieved_titles": [
+      "Focus Flow",
+      "Library Rain",
+      "Midnight Coding",
+      "Spacewalk Thoughts",
+      "Coffee Shop Stories",
+      "River Walk",
+      "Sandstone Sunset",
+      "Golden Hour",
+      "Glow Horizon"
+    ],
+    "weights_used": {
+      "genre": 0.3936,
+      "mood": 0.2178,
+      "energy": 0.2129,
+      "acousticness": 0.1758
+    },
+    "recommendations": [
+      {
+        "title": "Focus Flow",
+        "artist": "LoRoom",
+        "score": 0.9137,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Library Rain",
+        "artist": "Paper Lanterns",
+        "score": 0.744,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 1.0,
+          "acousticness": 0.7827
+        }
+      },
+      {
+        "title": "Midnight Coding",
+        "artist": "LoRoom",
+        "score": 0.6552,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.3495
+        }
+      },
+      {
+        "title": "Coffee Shop Stories",
+        "artist": "Slow Stereo",
+        "score": 0.3629,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.995,
+          "acousticness": 0.8596
+        }
+      },
+      {
+        "title": "Spacewalk Thoughts",
+        "artist": "Orbit Bloom",
+        "score": 0.3625,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.9406,
+          "acousticness": 0.9231
+        }
+      }
+    ]
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:23:02.778716",
+    "song": "Focus Flow",
+    "action": "like",
+    "weights_before": {
+      "genre": 0.3936,
+      "mood": 0.2178,
+      "energy": 0.2129,
+      "acousticness": 0.1758
+    },
+    "weights_after": {
+      "genre": 0.385,
+      "mood": 0.2358,
+      "energy": 0.23,
+      "acousticness": 0.1492
+    }
+  },
+  {
+    "type": "feedback",
+    "timestamp": "2026-04-26T23:23:03.370445",
+    "song": "Focus Flow",
+    "action": "dislike",
+    "weights_before": {
+      "genre": 0.385,
+      "mood": 0.2358,
+      "energy": 0.23,
+      "acousticness": 0.1492
+    },
+    "weights_after": {
+      "genre": 0.3954,
+      "mood": 0.2139,
+      "energy": 0.2091,
+      "acousticness": 0.1815
+    }
+  },
+  {
+    "type": "recommendation",
+    "timestamp": "2026-04-26T23:52:38.392600",
+    "query": "dark electronic night driving moody",
+    "user_profile": {
+      "vibe_text": "dark electronic night driving moody",
+      "genre": "electronic",
+      "mood": "moody",
+      "energy": 0.7,
+      "likes_acoustic": false
+    },
+    "retrieved_count": 6,
+    "retrieved_titles": [
+      "Night Drive Loop",
+      "Firefly Night",
+      "Gym Hero",
+      "Midnight Coding",
+      "Thunder Forge",
+      "Storm Runner"
+    ],
+    "weights_used": {
+      "genre": 0.3954,
+      "mood": 0.2139,
+      "energy": 0.2091,
+      "acousticness": 0.1815
+    },
+    "recommendations": [
+      {
+        "title": "Firefly Night",
+        "artist": "Neon Pulse",
+        "score": 0.6719,
+        "feature_scores": {
+          "genre": 1.0,
+          "mood": 0.0,
+          "energy": 0.667,
+          "acousticness": 0.7548
+        }
+      },
+      {
+        "title": "Night Drive Loop",
+        "artist": "Neon Echo",
+        "score": 0.5157,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 1.0,
+          "energy": 0.9692,
+          "acousticness": 0.5461
+        }
+      },
+      {
+        "title": "Gym Hero",
+        "artist": "Max Pulse",
+        "score": 0.2839,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5162,
+          "acousticness": 0.9692
+        }
+      },
+      {
+        "title": "Storm Runner",
+        "artist": "Voltline",
+        "score": 0.2807,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.5762,
+          "acousticness": 0.8825
+        }
+      },
+      {
+        "title": "Thunder Forge",
+        "artist": "Iron Veil",
+        "score": 0.2694,
+        "feature_scores": {
+          "genre": 0.0,
+          "mood": 0.0,
+          "energy": 0.4868,
+          "acousticness": 0.9231
+        }
+      }
+    ]
+  }
+]

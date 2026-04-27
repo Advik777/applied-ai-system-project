@@ -1,3 +1,6 @@
 pandas
 pytest
 streamlit
+flask
+ollama
+scikit-learn
